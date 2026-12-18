@@ -4,6 +4,10 @@ Commerce Reference System is a full-stack commerce reference repository. It comb
 
 The repository is meant to help engineers, reviewers, and architects understand the target system shape, service boundaries, delivery approach, and local development flow without digging through the whole codebase first.
 
+## Purpose
+
+This system is a reviewable reference for designing and operating a complete commerce platform across customer, staff, and service boundaries. It demonstrates how storefront and backoffice experiences coordinate with independently owned services, and gives teams a concrete baseline for architecture reviews, delivery planning, security, and operational readiness. It is not positioned as a turnkey production product.
+
 ## Repository Layout
 
 - `src/front-end/storefront`: customer-facing React application
@@ -68,3 +72,9 @@ flowchart LR
 - This repository is shared for learning, technical review, and knowledge sharing.
 - No permission is granted to copy, reuse, modify, redistribute, sublicense, sell, deploy, or use this code in another repository, product, service, or internal system without prior written approval from the repository owner.
 - See [LICENSE](LICENSE), [DISCLAIMER.md](DISCLAIMER.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## Validation and status
+
+Follow [`docs/run-local.md`](docs/run-local.md) to start the applicable services and use each application or service's test project for validation. The repository is a reviewable reference system, not a turnkey production deployment; incomplete or extension-point behavior is tracked in [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+
+Security expectations and environment hardening are documented in [`docs/security-hardening.md`](docs/security-hardening.md). Never commit production credentials, customer data, or signing material.
